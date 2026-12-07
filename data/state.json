@@ -3,7 +3,7 @@
   "app": {
    "ok": true,
    "code": 200,
-   "ms": 250,
+   "ms": 232,
    "why": "",
    "since": "2026-10-21T09:31:49.773Z",
    "fails": 0,
@@ -12,7 +12,7 @@
   "links": {
    "ok": true,
    "code": 200,
-   "ms": 229,
+   "ms": 225,
    "why": "",
    "since": "2026-10-21T09:31:49.773Z",
    "fails": 0,
@@ -28,23 +28,23 @@
    "issue": null
   },
   "doemee": {
-   "ok": true,
-   "code": 200,
-   "ms": 223,
-   "why": "",
-   "since": "2026-10-21T09:31:49.773Z",
-   "fails": 0,
+   "ok": false,
+   "code": 0,
+   "ms": 10494,
+   "why": "UND_ERR_CONNECT_TIMEOUT",
+   "since": "2026-12-07T12:30:40.484Z",
+   "fails": 1,
    "issue": null
   },
   "health": {
    "ok": true,
    "code": 200,
-   "ms": 421,
+   "ms": 305,
    "why": "",
    "since": "2026-10-21T09:31:49.773Z",
    "fails": 0,
    "issue": null
   }
  },
- "checkedAt": "2026-12-07T12:20:39.610Z"
+ "checkedAt": "2026-12-07T12:30:40.484Z"
 }
